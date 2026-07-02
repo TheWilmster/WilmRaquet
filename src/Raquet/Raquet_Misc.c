@@ -2,11 +2,7 @@
 
 /* 1 for display cursor, 0 for disable cursor */
 void Raquet_ShowCursor(int toggle) {
-    if (toggle) {
-        SDL_ShowCursor();
-    } else {
-        SDL_HideCursor();
-    }
+    SDL_ShowCursor(toggle);
 }
 
 /* Get an absolute string to an asset from the assets folder */
